@@ -1,4 +1,5 @@
 # Coffee brew study
+Welcome to the wiki for the coffee brew study! The study consists of two main parts: analysis of coffee brews by untargeted metabolomics and targeted analysis of known coffee compounds described in databases and in scientific literature.
 ### Analysis of commonly consumed coffee brews by metabolomics
 #### 1. Exploratory analysis of untargeted data
 PCA and PCPR2 are performed on all features detected by untargeted metabolomics. PCA visualises samples and QCs on a scores plot after removal of 6 blanks. PCPR2 is performed on selected samples only (one replicate from each pair), and on the subset of filter coffees only to remove the influence of brew method.
