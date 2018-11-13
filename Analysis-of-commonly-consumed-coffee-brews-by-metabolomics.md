@@ -1,4 +1,3 @@
-### Analysis of commonly consumed coffee brews by metabolomics
 Welcome to the wiki for the coffee brew study! The study consists of two main parts: analysis of coffee brews by untargeted metabolomics and targeted analysis of known coffee compounds described in databases and in scientific literature.
 
 #### 1. Exploratory analysis of untargeted data
@@ -22,3 +21,5 @@ Selected samples, rejected samples and blanks were extracted (182 samples). Pool
 
 ##### Update at June 2018: More compounds excluded
 File was exported from ProFinder as "export detailed csv". Due to the commas in compound names, it was difficult to parse the csv to be read in directly. Therefore, the csv was manually manipulated in Excel to correct the shifted rows. Codes were given to each extracted compound eg cmpd_152_3.11. Excel file location: `\\Inti\BMA\Coffee project NCI\Targeted analysis 88 cmpds Feb 15.xlsx`. The "cleaned" sheet was exported to the R project directory.
+
+This wiki is continuously in development, so check back soon!
